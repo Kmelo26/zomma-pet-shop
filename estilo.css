@@ -1,0 +1,22 @@
+@font-face{ font-family:"Oswald"; font-weight:500; src:url("oswald-500.woff2") format("woff2"); font-display:swap; }
+*{ box-sizing:border-box; }
+body{ margin:0; font-family:Arial, Helvetica, sans-serif; color:#333; background:#fef5f6; line-height:1.6; }
+a{ color:#e8626a; }
+.topo{ background:#fff; border-bottom:4px solid #e8626a; }
+.topo .dentro{ max-width:860px; margin:0 auto; padding:16px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.topo img{ height:54px; }
+.topo nav a{ font-weight:700; text-decoration:none; margin-left:18px; font-size:14px; }
+main{ max-width:860px; margin:0 auto; padding:40px 24px 60px; }
+.hero{ text-align:center; padding:30px 0 10px; }
+.hero img{ width:min(360px, 80%); }
+.hero h1{ font-family:"Oswald", Arial, sans-serif; font-weight:500; letter-spacing:.05em; text-transform:uppercase; font-size:34px; margin:20px 0 6px; color:#111; }
+.hero p{ color:#666; font-size:17px; margin:0 auto; max-width:560px; }
+.servicos{ list-style:none; padding:0; margin:34px 0 0; display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+.servicos li{ background:#fff; border-radius:999px; padding:10px 18px; font-weight:700; font-size:15px; box-shadow:0 8px 20px rgba(190,80,85,.12); }
+.servicos li::before{ content:"▲"; color:#e8626a; font-size:11px; margin-right:8px; position:relative; top:-1px; }
+.caixa{ background:#fff; border-radius:16px; padding:28px 30px; margin-top:40px; box-shadow:0 12px 30px rgba(190,80,85,.10); }
+.caixa h2{ font-family:"Oswald", Arial, sans-serif; font-weight:500; letter-spacing:.04em; text-transform:uppercase; font-size:22px; margin:0 0 8px; color:#111; }
+.doc h1{ font-family:"Oswald", Arial, sans-serif; font-weight:500; letter-spacing:.04em; text-transform:uppercase; font-size:30px; margin:0 0 4px; color:#111; }
+.doc .data{ color:#8b8486; font-size:14px; margin-bottom:24px; }
+.doc h2{ font-size:18px; margin:28px 0 6px; color:#c94f57; }
+footer{ text-align:center; color:#a3989a; font-size:13px; padding:24px; }
